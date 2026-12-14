@@ -1,0 +1,11 @@
+
+const PRODUCTS = [
+  {id:1,name:"Country Sourdough",category:"Roti",price:38000,variant:["Mini","Regular","Family"],image:"https://images.unsplash.com/photo-1775591648306-9d1889c0b019?auto=format&fit=crop&w=1000&q=85",tag:"BATCH NO. 01",tone:"blue",description:"Crust renyah, bagian dalam chewy, difermentasi perlahan."},
+  {id:2,name:"Butter Croissant",category:"Pastry",price:22000,variant:["Classic","Almond","Choco"],image:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=850&q=85",tag:"CROWD FAVE",tone:"red",description:"Lapisan flaky dengan aroma butter yang kaya."},
+  {id:3,name:"Berry Cloud Cake",category:"Kue",price:45000,variant:["Slice","Whole 16 cm"],image:"https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=850&q=85",tag:"NEW DROP",tone:"yellow",description:"Sponge lembut, krim ringan, dan buah berry segar."},
+  {id:4,name:"Cinnamon Swirl",category:"Pastry",price:26000,variant:["Classic","Cream Cheese"],image:"https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=850&q=85",tag:"SWEET SPOT",tone:"yellow",description:"Gulungan kayu manis dengan glaze tipis."},
+  {id:5,name:"Choco Danish",category:"Pastry",price:28000,variant:["Dark Choco","Milk Choco"],image:"https://images.unsplash.com/photo-1774979517550-2b9f916b8eb4?auto=format&fit=crop&w=1000&q=85",tag:"BATCH NO. 05",tone:"blue",description:"Pastry renyah dengan cokelat di setiap gigitan."},
+  {id:6,name:"Soft Milk Loaf",category:"Roti",price:32000,variant:["Original","Cheese"],image:"https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=850&q=85",tag:"SOFT CLUB",tone:"red",description:"Roti susu super empuk untuk sarapan dan camilan."},
+  {id:7,name:"Choco Chunk Muffin",category:"Kue",price:18000,variant:["Single","Box of 4"],image:"https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=850&q=85",tag:"LITTLE TREAT",tone:"yellow",description:"Muffin moist dengan potongan cokelat."},
+  {id:8,name:"Lemon Loaf",category:"Kue",price:35000,variant:["Slice","Whole Loaf"],image:"https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=850&q=85",tag:"CITRUS CLUB",tone:"blue",description:"Cake lemon dengan rasa segar dan aroma citrus."}
+];

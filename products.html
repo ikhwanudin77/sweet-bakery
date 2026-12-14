@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Goods — Sweet Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="goods-page">
+  <div class="ticker"><div class="ticker-track"><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span></div></div>
+  <header class="site-header"><nav class="navbar wrap" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">＋</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home <sup>01</sup></a><a class="active" href="products.html">Shop <sup>02</sup></a><a href="checkout.html">Keranjang <sup>03</sup></a></div>
+    <a class="bag-link" href="checkout.html">BAG <span id="cartCount">0</span> ↗</a>
+  </nav></header>
+
+  <main>
+    <section class="goods-masthead">
+      <div class="wrap goods-title-row"><div><p class="section-kicker">02 / THE GOOD STUFF</p><h1>THE<br><span>GOODS.</span></h1></div><div class="goods-intro"><span class="asterisk">✳</span><p>Semua dibuat dalam batch kecil, dengan bahan pilihan, dan tentu saja banyak rasa sayang.</p><span class="goods-count" id="resultCount">08 ITEMS / MENU</span></div></div>
+    </section>
+    <section class="wrap catalog-area">
+      <div class="catalog-controls">
+        <label class="search-field"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari sesuatu yang enak..." aria-label="Cari produk"></label>
+        <div class="filter-controls" id="categoryFilters">
+          <button class="filter-button active" data-category="Semua">ALL ITEMS</button>
+          <button class="filter-button" data-category="Roti">BREAD</button>
+          <button class="filter-button" data-category="Pastry">PASTRY</button>
+          <button class="filter-button" data-category="Kue">CAKES</button>
+        </div>
+      </div>
+      <div class="goods-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><span>OOPS!</span><h2>NOT IN THIS BATCH.</h2><p>Coba kata pencarian atau kategori lainnya.</p></div>
+      <div class="catalog-bottom"><span>SMALL BATCH / BIG LOVE</span><a href="checkout.html">DONE PICKING? GO TO BAG ↗</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a><div class="footer-slogan">GOOD THINGS<br>TAKE DOUGH.</div><div class="footer-info"><span>FIND YOUR DAILY JOY</span><a href="index.html">HOME ↗</a><a href="checkout.html">YOUR BAG ↗</a><small>hello@sweetbakery.example<br>OPEN DAILY / 08.00—20.00</small></div></div><div class="wrap footer-bottom"><span>© 2026 SWEET BAKERY / UAS PROJECT — IHКWANUDIN / ABSEN 14</span><span>MADE FRESH, NEVER BORING ✳</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/products.js"></script><script src="js/main.js"></script><script src="js/products-page.js"></script>
+</body>
+</html>

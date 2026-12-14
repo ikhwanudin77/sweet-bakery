@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Bakery — roti dan pastry artisan, dibuat segar setiap hari.">
+  <title>Sweet Bakery — Good Things Take Dough</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <div class="ticker" aria-label="Informasi toko">
+    <div class="ticker-track"><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span></div>
+  </div>
+  <header class="site-header">
+    <nav class="navbar wrap" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="Sweet Bakery beranda"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">＋</button>
+      <div class="nav-links" id="navLinks"><a class="active" href="index.html">Home <sup>01</sup></a><a href="products.html">Shop <sup>02</sup></a><a href="checkout.html">Keranjang <sup>03</sup></a></div>
+      <a class="bag-link" href="checkout.html">BAG <span id="cartCount">0</span> ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="micro-label"><span class="live-dot"></span> INDEPENDENT NEIGHBORHOOD BAKERY / EST. 2026</p>
+        <h1>GOOD<br>THINGS<br>TAKE <span>DOUGH.</span></h1>
+        <div class="hero-bottomline">
+          <p>Roti yang serius soal rasa,<br>tapi santai soal suasana.</p>
+          <a class="round-link" href="products.html" aria-label="Jelajahi produk">SHOP<br>NOW <b>↘</b></a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-art-back"></div>
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=90" alt="Roti artisan segar di meja bakery">
+        <div class="hero-sunburst"><span>BAKED</span><b>FRESH</b><span>DAILY!</span></div>
+        <div class="hero-art-tag">NO. 001 / THE DAILY LOAF</div>
+      </div>
+      <div class="hero-side-note">SMALL BATCH<br>BIG MOOD<br>GOOD FOOD.</div>
+    </section>
+
+    <section class="manifesto-band">
+      <div class="wrap manifesto-inner"><span>NOT JUST BREAD.</span><span class="manifesto-star">✳</span><strong>A LITTLE JOY, OVEN-FRESH.</strong><span class="manifesto-star">✳</span><span>MADE HERE.</span></div>
+    </section>
+
+    <section class="category-section wrap">
+      <div class="section-topline"><span class="section-kicker">01 / FIND YOUR FIX</span><span class="section-note">THREE WAYS TO MAKE TODAY BETTER</span></div>
+      <div class="category-layout">
+        <a class="category-tile tile-bread" href="products.html?category=Roti"><span class="tile-number">A.</span><span class="tile-word">BREAD<br>HEADS</span><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=700&q=85" alt="Roti artisan"><span class="tile-arrow">↗</span></a>
+        <a class="category-tile tile-pastry" href="products.html?category=Pastry"><span class="tile-number">B.</span><span class="tile-word">FANCY<br>FOLDS</span><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="Croissant pastry"><span class="tile-arrow">↗</span></a>
+        <a class="category-tile tile-cake" href="products.html?category=Kue"><span class="tile-number">C.</span><span class="tile-word">CAKE<br>BREAK</span><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85" alt="Kue stroberi"><span class="tile-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="wrap">
+        <div class="section-topline"><span class="section-kicker">02 / THE CROWD PLEASERS</span><a class="section-note link-note" href="products.html">SEE ALL THE GOODS ↗</a></div>
+        <div class="featured-heading"><h2>THE GOOD<br><span>STUFF.</span></h2><p>Yang sering habis duluan.<br>Jangan sampai keduluan orang.</p></div>
+        <div class="featured-grid" id="featuredProducts" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="bakery-note wrap">
+      <div class="note-stamp">MADE<br>WITH<br>FEELING<br>✳</div>
+      <div class="note-copy"><p class="section-kicker">03 / OUR LITTLE RULE</p><h2>NO SHORTCUTS.<br><span>JUST GOOD DOUGH.</span></h2><p>Kami percaya makanan enak dimulai dari proses yang benar. Adonan diberi waktu, bahan dipilih dengan teliti, lalu semuanya dipanggang dalam batch kecil supaya kamu mendapat yang terbaik.</p><a href="products.html" class="underlined-link">PILIH CAMILANMU <b>↗</b></a></div>
+      <div class="note-photo"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=85" alt="Proses menyiapkan adonan roti"><span>THE WORK BEHIND THE GOOD STUFF / 06:00 AM</span></div>
+    </section>
+
+    <section class="big-order-cta">
+      <div class="wrap cta-inner"><p class="section-kicker">HUNGRY YET?</p><h2>LET'S GET<br><span>BAKING.</span></h2><a href="products.html" class="cta-circle">GRAB<br>THE GOOD<br>STUFF ↗</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a><div class="footer-slogan">GOOD THINGS<br>TAKE DOUGH.</div><div class="footer-info"><span>FIND YOUR DAILY JOY</span><a href="products.html">THE GOODS ↗</a><a href="checkout.html">YOUR BAG ↗</a><small>hello@sweetbakery.example<br>OPEN DAILY / 08.00—20.00</small></div></div>
+    <div class="wrap footer-bottom"><span>© 2026 SWEET BAKERY</span><span>MADE FRESH, NEVER BORING ✳</span></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/products.js"></script><script src="js/main.js"></script>
+</body>
+</html>

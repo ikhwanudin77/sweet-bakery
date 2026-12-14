@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag — Sweet Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+  <div class="ticker"><div class="ticker-track"><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span><span>FRESH BATCH EVERY MORNING ✳ GOOD THINGS TAKE DOUGH ✳ PICK UP SOMETHING NICE ✳ </span></div></div>
+  <header class="site-header"><nav class="navbar wrap" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">＋</button>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home <sup>01</sup></a><a href="products.html">Shop <sup>02</sup></a><a class="active" href="checkout.html">Keranjang <sup>03</sup></a></div>
+    <a class="bag-link" href="checkout.html">BAG <span id="cartCount">0</span> ↗</a>
+  </nav></header>
+
+  <main>
+    <section class="checkout-masthead"><div class="wrap checkout-title"><p class="section-kicker">03 / YOUR GOODIES ARE ALMOST YOURS</p><h1>YOUR BAG<span>!</span></h1><p>One last thing. Isi detail pesanan, lalu kami siapkan yang fresh buat kamu.</p></div></section>
+    <section class="wrap checkout-workspace">
+      <div class="checkout-left">
+        <div class="checkout-block-heading"><span>01</span><div><h2>THE BAG CHECK.</h2><p>Pastikan pilihanmu sudah benar.</p></div><a href="products.html">ADD MORE +</a></div>
+        <div id="checkoutItems" class="checkout-items"></div>
+        <div id="checkoutEmpty" class="empty-bag hidden"><div class="empty-bag-icon">:(</div><h3>YOUR BAG IS EMPTY.</h3><p>Belum ada roti yang dipilih. Yuk cari yang kamu suka.</p><a href="products.html" class="solid-link">BROWSE THE GOODS ↗</a></div>
+        <div class="bag-total-lines"><div><span>SUBTOTAL</span><b id="subtotalValue">Rp0</b></div><div><span>DELIVERY FEE</span><b id="shippingValue">Rp0</b></div><div class="bag-grand-total"><span>TOTAL TO PAY</span><b id="totalValue">Rp0</b></div><small>Biaya pengiriman simulasi untuk kebutuhan demonstrasi project UAS.</small></div>
+      </div>
+      <div class="checkout-right">
+        <div class="checkout-block-heading"><span>02</span><div><h2>THE HAND-OFF.</h2><p>Kemana pesanan ini harus pergi?</p></div></div>
+        <form id="checkoutForm" novalidate>
+          <div class="input-block"><label for="customerName">NAMA PENERIMA <i>*</i></label><input id="customerName" name="customerName" type="text" placeholder="Nama lengkap" required minlength="3"><small class="field-error" id="nameError"></small></div>
+          <div class="input-two">
+            <div class="input-block"><label for="customerPhone">NOMOR TELEPON <i>*</i></label><input id="customerPhone" name="customerPhone" type="tel" placeholder="08xxxxxxxxxx" required><small class="field-error" id="phoneError"></small></div>
+            <div class="input-block"><label for="customerEmail">EMAIL</label><input id="customerEmail" name="customerEmail" type="email" placeholder="nama@email.com"><small class="field-error" id="emailError"></small></div>
+          </div>
+          <div class="input-block"><label for="customerAddress">ALAMAT PENGIRIMAN <i>*</i></label><textarea id="customerAddress" name="customerAddress" rows="3" placeholder="Alamat lengkap, kecamatan, kota..." required minlength="8"></textarea><small class="field-error" id="addressError"></small></div>
+          <div class="input-block"><label for="orderNote">SPECIAL REQUEST / CATATAN</label><textarea id="orderNote" name="orderNote" rows="2" placeholder="Ada pesan khusus? (opsional)"></textarea></div>
+          <div class="payment-block"><label class="payment-label">PILIH CARA BAYAR</label><label class="payment-choice"><input type="radio" name="paymentMethod" value="Transfer Bank" checked><span>TRANSFER BANK</span><b>01</b></label><label class="payment-choice"><input type="radio" name="paymentMethod" value="COD"><span>PAY ON DELIVERY (COD)</span><b>02</b></label></div>
+          <p id="formStatus" class="form-status" role="status"></p>
+          <button type="submit" id="placeOrderButton" class="place-order">PLACE MY ORDER <span>↗</span></button>
+        </form>
+      </div>
+    </section>
+    <section class="wrap order-history"><div class="history-heading"><div><p class="section-kicker">04 / PAPER TRAIL</p><h2>PAST GOOD TIMES.</h2></div><button id="clearHistoryButton" type="button">CLEAR HISTORY ×</button></div><div id="orderHistory" class="history-list"><p class="history-empty">Belum ada pesanan tercatat di browser ini.</p></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-symbol">S<span>!</span></span><span class="brand-name">SWEET<br><b>BAKERY</b></span></a><div class="footer-slogan">GOOD THINGS<br>TAKE DOUGH.</div><div class="footer-info"><span>FIND YOUR DAILY JOY</span><a href="index.html">HOME ↗</a><a href="products.html">THE GOODS ↗</a><small>hello@sweetbakery.example<br>OPEN DAILY / 08.00—20.00</small></div></div><div class="wrap footer-bottom"><span>© 2026 SWEET BAKERY / UAS PROJECT — IHКWANUDIN / ABSEN 14</span><span>MADE FRESH, NEVER BORING ✳</span></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successTitle"><div class="success-modal"><div class="success-mark">✓</div><p class="section-kicker">ORDER IN THE OVEN!</p><h2 id="successTitle">NICE ONE.</h2><p>Pesananmu berhasil dicatat di browser ini.</p><div id="receiptDetails" class="receipt-details"></div><button id="closeSuccessModal" class="place-order" type="button">GOT IT ↗</button></div></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/products.js"></script><script src="js/main.js"></script><script src="js/checkout.js"></script>
+</body>
+</html>
